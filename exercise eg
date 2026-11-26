@@ -1,0 +1,23 @@
+// Creating a function that can combine firstname and surname
+function fullname(a,b){
+
+  return // keyword not compuusory
+}
+console.log(fullname('Matthew', 'Brown') +'is good at code')
+console.log(`${a}${b}`); // template literals
+
+//Hoisting
+if (true){
+  let name = 'Matthew'
+  let age = 30
+  let surname = 'Brown'
+}
+// arrow function --return automatically
+const fullname = (a,b)== `${a} ${b}`
+
+fullname()
+function fullname(a,b){
+    return`${a} ${b}`
+}
+  
+
